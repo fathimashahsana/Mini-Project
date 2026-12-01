@@ -32,6 +32,7 @@ Created three dashboard pages:
 - Olympic Overview: Total Athlete, Top 10 Country, Medal Distribution, Participants by Year and Season, Sex by Year, Athlete Participation by Year, Top 5 most participant Sports, Total Team, Total Medal, Total Sport.
 
 Key Insights
+
 Analyzed athlete participation across different Olympic years and seasons.
 Compared male and female athlete participation.
 Identified the top 10 countries by athlete participation.
